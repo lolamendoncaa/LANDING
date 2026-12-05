@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIDERS — La unión hace la fuerza · G31 Mendonca y Zeiguer</title>
+<meta name="description" content="RIDERS: sistema de espacios, mobiliario y servicios para la espera de los repartidores en la Ciudad de Buenos Aires. Laboratorio de Diseño VIII · LED UTDT · 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/riders.css">
+</head>
+<body>
+<div id="cur"></div><div id="curRing"></div>
+<div id="route" aria-hidden="true"><i></i></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="logo" viewBox="0 0 760 200">
+<polygon points="0,64 0,32 0,0 84,0 84,14 34,64" fill="currentColor"/>
+<polygon points="760,136 760,168 760,200 676,200 676,186 726,136" fill="currentColor"/>
+<text x="380" y="134" text-anchor="middle" font-family="Panchang, sans-serif" font-weight="700" font-size="104" textLength="600" lengthAdjust="spacingAndGlyphs" fill="currentColor">RIDERS</text>
+</symbol>
+</svg>
+
+<nav class="top solid" aria-label="Capítulos">
+<div class="wrap">
+<a class="logo" href="#intro" aria-label="RIDERS, inicio"><svg viewBox="0 0 760 200"><use href="#logo"/></svg></a>
+<ul>
+<li><a href="#c1">I · Pausa</a></li>
+<li><a href="#c2">II · Forma</a></li>
+<li><a href="#c3">III · Sistema</a></li>
+<li><a href="#c4">IV · Red</a></li>
+<li><a href="#c5">V · Identidad</a></li>
+<li><a href="#c6">VI · Fuerza</a></li>
+<li><a href="investigacion.html">Investigación ↗</a></li>
+</ul>
+</div>
+</nav>
+
+<!-- La cadena: cada capítulo es un eslabón que se cierra cuando estás en él -->
+<nav id="chain" class="hidden" aria-label="Cadena de capítulos"></nav>
+
+<!-- ============ TÍTULO · EL ENTRE ============ -->
+<header id="intro" aria-label="RIDERS: el tiempo entre pedidos se vuelve el proyecto">
+<div class="pin">
+<h1 class="disp" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">RIDERS — Espera entre pedidos</h1>
+<svg id="introSvg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+<p class="cue" id="cue">↓ Bajá: cerrá el espacio entre pedidos</p>
+<div class="meta"><span>G31 · Lola Mendonca · Nicole Zeiguer</span><span>Laboratorio de Diseño VIII · LED UTDT · 2026</span></div>
+</div>
+</header>
+
+<!-- ======================= I · LA PAUSA ======================= -->
+<section class="chap az" id="c1" data-from="az">
+<div class="pin"><svg class="join" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+<div class="in"><span class="rom">I</span><h2>La pausa</h2><p>Entre un pedido y el siguiente hay un tiempo que nadie diseñó.</p><span class="brief">Síntesis · audiovisual · problemática</span></div></div>
+</section>
+
+<section id="sintesis" class="sec">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>01</b>Síntesis conceptual<i></i></div></div>
+<p class="manif" id="manif">RIDERS convierte la espera informal de los repartidores en un lugar propio: espacios, mobiliario y servicios que se arman como una cadena, porque la unión hace la fuerza.</p>
+<div class="cols c2" style="margin-top:72px;align-items:start">
+<p class="rv" style="margin:0;font-size:clamp(16px,1.25vw,19px)">Un sistema de espacios y servicios distribuidos en puntos estratégicos de la ciudad, adaptados al tipo y a la duración de la espera. Transforma una pausa informal en una oportunidad de encuentro, cooperación y apoyo mutuo, y fortalece a la comunidad de repartidores.</p>
+<div>
+<p style="margin:0 0 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700">Valor de transformación</p>
+<div class="cols" style="gap:18px">
+<div class="shift rv"><p class="from">Esperar en la vereda</p><p class="to">Un lugar propio, con agua, baño, carga y sombra.</p></div>
+<div class="shift rv d1"><p class="from">Un banco suelto</p><p class="to">Un sistema que se adapta a cuánto y cómo se espera.</p></div>
+<div class="shift rv d2"><p class="from">Cada uno por su cuenta</p><p class="to">Una red física y digital que fortalece a la comunidad.</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="video" class="sec gr" style="padding-top:clamp(64px,7vw,110px)">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>02</b>Audiovisual<i></i></div></div>
+<div class="vid" id="vid">
+<video controls playsinline preload="metadata" poster="img/hero.jpg">
+<source src="video/G31_Audiovisual_Mendonca-Zeiguer.mp4" type="video/mp4">
+<source src="video/G31_Audiovisual_Mendonca-Zeiguer.mov" type="video/mp4">
+</video>
+<div class="miss"><img src="img/hero.jpg" alt=""><p class="disp" style="font-size:clamp(22px,2.4vw,40px);margin:0">Trailer RIDERS</p><p class="small" style="margin:8px 0 0">El video se muestra acá al agregar el archivo en la carpeta /video.</p></div>
+</div>
+</div>
+</section>
+
+<section id="problema" class="sec">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>03</b>Problemática · resumen de investigación<i></i></div>
+<h2 class="rv">La espera ya existe. Lo que falta es un lugar para ella.</h2>
+<p class="rv d1">Los repartidores esperan entre pedidos en espacios urbanos que no contemplan sus necesidades: sin baño, sin agua, sin sombra, sin un lugar para la mochila o la bici. Sin espacios propios, el descanso, el encuentro y los vínculos como comunidad quedan librados a la vereda.</p></div>
+<div class="hour rv">
+<p style="margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700">Una hora de trabajo</p>
+<svg id="hourSvg" viewBox="0 0 1200 150" role="img" aria-label="Línea de una hora con dos pedidos y el tiempo de espera entre ellos"></svg>
+<div class="read"><div><b id="hourMin" style="color:var(--fucsia)">00</b> min de espera</div><div><b id="hourPed" style="color:var(--azul)">0</b> pedidos</div><p class="src" style="margin:0">Ilustrativo, con ≈2 pedidos por hora en promedio (<a href="https://chequeado.com/el-explicador/radiografia-de-los-repartidores-y-conductores-de-apps-en-argentina-quienes-trabajan-cuanto-ganan-y-por-que-crece-el-sector/" target="_blank" rel="noopener">Chequeado, 2026</a>).</p></div>
+</div>
+<div class="cols c3" style="margin-top:56px">
+<div class="stat rv"><span class="n" data-count="1" data-pre="+" data-suf=" M">0</span><p>personas trabajan como repartidores o conductores de apps en Argentina (estimación del sector).</p><p class="src"><a href="https://chequeado.com/el-explicador/radiografia-de-los-repartidores-y-conductores-de-apps-en-argentina-quienes-trabajan-cuanto-ganan-y-por-que-crece-el-sector/" target="_blank" rel="noopener">Chequeado</a></p></div>
+<div class="stat rv d1"><span class="n" data-count="70" data-suf=" %">0</span><p>de las órdenes se concentra al mediodía y a la noche: entre los picos, la espera se alarga.</p><p class="src"><a href="https://www.forbesargentina.com/negocios/la-sociedad-cansancio-impulsa-negocio-delivery-n90236" target="_blank" rel="noopener">PedidosYa, en Forbes Argentina</a></p></div>
+<div class="stat rv d2"><span class="n">2026</span><p>La Ciudad responsabiliza a los comercios por la espera en la vereda. La regla ordena la vereda, pero nadie diseña la espera.</p><p class="src"><a href="https://www.derechoenzapatillas.com/2026/repartidores-en-la-vereda-que-dice-la-normativa/" target="_blank" rel="noopener">Derecho en Zapatillas</a></p></div>
+</div>
+<p style="margin-top:48px"><a class="btn" href="investigacion.html">Investigación completa: datos, horarios, modos de espera y fuentes →</a></p>
+</div>
+</section>
+
+<!-- ======================= II · LA FORMA ======================= -->
+<section class="chap li" id="c2">
+<div class="pin"><svg class="join" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+<div class="in"><span class="rom">II</span><h2>La forma</h2><p>La herramienta del repartidor se vuelve el lugar donde descansa.</p><span class="brief">Concepto · del cuadro al módulo</span></div></div>
+</section>
+
+<section id="origen" aria-label="Del cuadro de la bicicleta al módulo RIDERS">
+<div class="pin">
+<div class="wrap">
+<div>
+<div class="sh" style="margin-bottom:0"><div class="lab"><b>04</b>Del cuadro al módulo<i></i></div>
+<h2 style="font-size:clamp(28px,3.2vw,56px)">La forma sale de la bici.</h2></div>
+<ol class="steps-o" id="ostep">
+<li><b>01</b><span>Todo empieza en la herramienta de trabajo del repartidor: la bicicleta.</span></li>
+<li><b>02</b><span>El cuadro: dos triángulos que comparten un caño y trabajan juntos.</span></li>
+<li><b>03</b><span>Ordenados a 45°, los triángulos se vuelven dos piezas de chapa plegada.</span></li>
+<li><b>04</b><span>Las piezas encastran. Ninguna funciona sola.</span></li>
+<li><b>05</b><span>Encadenadas con listones de madera plástica, arman bancos, apoyos y mesas.</span></li>
+<li><b>06</b><span>Y la misma forma firma la identidad.</span></li>
+</ol>
+<div class="obar"><i id="obar"></i></div>
+</div>
+<svg id="origenSvg" viewBox="0 0 1000 620" role="img" aria-label="Animación: el cuadro de la bicicleta se transforma en el módulo RIDERS y luego en el logo"></svg>
+</div>
+</div>
+</section>
+
+<section id="conceptos" class="sec">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>04.1</b>Conceptos de forma<i></i></div>
+<h2 class="rv">Seis ideas, una pieza.</h2>
+<p class="rv d1">Todo el sistema se explica con las dos piezas del módulo.</p></div>
+<div class="concepts" id="concepts"></div>
+</div>
+</section>
+
+<!-- ======================= III · EL SISTEMA ======================= -->
+<section class="chap az" id="c3">
+<div class="pin"><svg class="join" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+<div class="in"><span class="rom">III</span><h2>El sistema</h2><p>Ninguna pieza funciona sola.</p><span class="brief">Sistema de piezas</span></div></div>
+</section>
+
+<section id="sistema" class="sec az" style="padding-top:0">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>05</b>Sistema de piezas<i></i></div>
+<h2 class="rv">13 piezas, 4 subsistemas, una sola lógica.</h2>
+<p class="rv d1">Tocá cada pieza: qué es, cómo está hecha y qué resuelve.</p></div>
+<div class="subs" id="subs"></div>
+<div class="piece" id="piece" aria-live="polite"></div>
+</div>
+</section>
+
+<section id="configurar" class="sec gr">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>05.1</b>Una pieza, muchas pausas<i></i></div>
+<h2 class="rv">El módulo se combina.</h2>
+<p class="rv d1">Dos módulos de chapa sostienen los listones. Apilados, el banco se vuelve apoyo; con una bandeja, guarda la mochila; cuando dos módulos se juntan, aparece una mesa.</p></div>
+<div class="mod-ui">
+<svg id="modSvg" viewBox="0 0 700 360" role="img" aria-label="Vista frontal del módulo RIDERS en la configuración elegida"></svg>
+<div class="opts" role="group" aria-label="Configuraciones">
+<button data-m="banco" aria-pressed="true">Banco <span>h 0,47 m</span></button>
+<button data-m="guardado" aria-pressed="false">Banco con guardado <span>bandeja a 0,13 m</span></button>
+<button data-m="respaldo" aria-pressed="false">Banco con respaldo <span>h 0,86 m</span></button>
+<button data-m="apoyo" aria-pressed="false">Apoyo <span>h 0,90 m</span></button>
+<button data-m="mesa" aria-pressed="false">Dos módulos: mesa <span>unión</span></button>
+<p class="src" style="color:#fff">Medidas de las fichas técnicas RIDERS.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="horiz" aria-label="Recorrido por el espacio verde">
+<div class="pin">
+<div class="hhead">
+<div class="sh" style="margin:0"><div class="lab"><b>05.2</b>El sistema en el espacio verde<i></i></div><h2 style="font-size:clamp(26px,3vw,52px)">Tres situaciones, una misma pausa.</h2></div>
+<p style="max-width:420px;margin:0;font-size:14px">Reparación, descanso y encuentro, higiene: los sectores se ordenan alrededor de un núcleo. Seguí bajando.</p>
+</div>
+<div class="track" id="track">
+<figure class="hcard"><span class="no">01</span><img src="img/aerea.jpg" alt="Vista aérea del espacio verde RIDERS"><figcaption><b>Llegar</b><span>Un núcleo en la plaza, con accesos desde los senderos.</span></figcaption></figure>
+<figure class="hcard"><span class="no">02</span><img src="img/riders-reparando.jpg" alt="Repartidores reparando una bici"><figcaption><b>Reparar</b><span>Soportes, herramientero e inflador bajo techo: ayuda entre pares.</span></figcaption></figure>
+<figure class="hcard"><span class="no">03</span><img src="img/bancos.jpg" alt="Bancos modulares encadenados"><figcaption><b>Encadenar</b><span>Los bancos se leen como una gran cadena entre canteros.</span></figcaption></figure>
+<figure class="hcard"><span class="no">04</span><img src="img/gradas.jpg" alt="Gradas de hormigón"><figcaption><b>Encontrarse</b><span>Gradas de hormigón para esperas informales y en grupo.</span></figcaption></figure>
+<figure class="hcard"><span class="no">05</span><img src="img/carga.jpg" alt="Estación de carga con paneles solares"><figcaption><b>Cargar</b><span>Paneles solares para la iluminación y la carga de celulares.</span></figcaption></figure>
+<figure class="hcard"><span class="no">06</span><img src="img/banos.jpg" alt="Baños y bacha comunitaria"><figcaption><b>Cuidarse</b><span>Cabinas sanitarias y una bacha comunitaria con agua.</span></figcaption></figure>
+<figure class="hcard"><span class="no">07</span><img src="img/iluminaria.jpg" alt="Luminarias sobre los bancos"><figcaption><b>Quedarse</b><span>Luminarias en Y: el espacio sigue vivo en el pico de la noche.</span></figcaption></figure>
+</div>
+<div class="hbar"><i id="hbar"></i></div>
+</div>
+</section>
+
+<!-- ======================= IV · LA RED ======================= -->
+<section class="chap ro" id="c4">
+<div class="pin"><svg class="join" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+<div class="in"><span class="rom">IV</span><h2>La red</h2><p>Cada espera tiene su lugar en la ciudad.</p><span class="brief">Usuarios · escalas · contextos · uso · implementación</span></div></div>
+</section>
+
+<section id="escalas" class="sec">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>06</b>Usuarios, escalas y contextos<i></i></div>
+<h2 class="rv">Tres tiempos, tres escalas.</h2>
+<p class="rv d1">RIDERS no parte de un lugar sino de cuánto se espera. Mové el control.</p></div>
+<div class="scale-ui">
+<div>
+<div class="wait-min"><span id="waitN">12</span><span style="font-size:.32em"> min</span></div>
+<label for="wait" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700">Duración de la espera</label>
+<input id="wait" type="range" min="1" max="90" value="12">
+<div class="scale-bar" aria-hidden="true"><span>Comercio</span><span>Parklet</span><span>Espacio verde</span></div>
+<p class="small" style="margin-top:28px">La app RIDERS hace esta misma lectura: según el tiempo y lo que necesitás, muestra el punto más cercano.</p>
+</div>
+<div class="scale-card" aria-live="polite">
+<div class="node" data-max="5"><img src="img/senaletica-cartel.jpg" alt="Señal Estación RIDERS"><div class="t"><span class="small" style="color:var(--lima)">Menos de 5 min · Escala 01</span><b>Comercio responsable</b>Locales adheridos que suman agua, baño, carga y lugar de espera, con condiciones claras: con o sin compra.<div class="chips"><span>Agua</span><span>Baño</span><span>Carga</span><span>Sombra</span></div></div></div>
+<div class="node" data-max="30"><img src="img/parklet.jpg" alt="Parklet RIDERS"><div class="t"><span class="small" style="color:var(--lima)">5 a 20 min · Escala 02</span><b>Parklet · parada</b>2 × 10 m de calzada frente a los comercios: asiento, apoyo y guardado, hidratación, bicicleteros y techo. Espera activa y social.<div class="chips"><span>20 m²</span><span>Activa</span><span>Social</span></div></div></div>
+<div class="node" data-max="999"><img src="img/aerea.jpg" alt="Espacio verde RIDERS"><div class="t"><span class="small" style="color:var(--lima)">40 a 90 min · Escala 03</span><b>Espacio verde · descanso</b>80 a 360 m² en una plaza, para 40 personas: baños, reparación, carga, gradas, bancos y apoyos. Espera pasiva y social.<div class="chips"><span>80–360 m²</span><span>40 personas</span><span>Pasiva</span></div></div></div>
+</div>
+</div>
+<div class="users">
+<div class="user rv"><b>Usuarios principales</b>Repartidores de plataformas, en bici, moto o a pie, que esperan entre pedidos en la calle.</div>
+<div class="user rv d1" style="border-color:var(--rosa)"><b>Usuarios secundarios</b>Comercios responsables, vecinos y peatones que recuperan la vereda, y el Gobierno de la Ciudad como gestor del espacio público.</div>
+<div class="user rv d2" style="border-color:var(--turq)"><b>Contextos</b>Veredas de polos gastronómicos, plazas cercanas subutilizadas y los alrededores de las tiendas de despacho.</div>
+</div>
+</div>
+</section>
+
+<section id="mapa">
+<div class="map-shell">
+<div class="map-side">
+<div class="sh" style="margin:0"><div class="lab"><b>06.1</b>La red en la ciudad<i></i></div></div>
+<h2 class="disp" style="font-size:clamp(26px,2.6vw,44px);margin:0">Donde se espera, RIDERS se ancla.</h2>
+<p class="small" style="margin:0">Los repartidores vuelven a esperar a los mismos puntos. La red ubica parklets en los polos gastronómicos y espacios verdes en las plazas cercanas.</p>
+<div><div class="clock" id="clock">12:00</div><div class="small" style="opacity:.8" id="clockLbl">Pico del mediodía</div></div>
+<svg id="spark" viewBox="0 0 240 60" preserveAspectRatio="none" aria-hidden="true"></svg>
+<label class="small" for="hour">Hora del día</label>
+<input id="hour" type="range" min="0" max="23.9" step="0.1" value="12">
+<div class="ctrl">
+<button id="play" aria-pressed="true">❚❚ Pausa</button>
+<button class="lay" data-l="flow" aria-pressed="true">Viajes</button>
+<button class="lay" data-l="wait" aria-pressed="true">Espera</button>
+<button class="lay" data-l="nodes" aria-pressed="true">Red RIDERS</button>
+</div>
+<div class="legend">
+<span><i style="background:#D7ED32"></i>Repartidor en viaje</span>
+<span><i style="background:#DF008C"></i>Repartidores esperando</span>
+<span><i style="background:#45C6AC;border-radius:2px"></i>Espacio verde RIDERS</span>
+<span><i style="background:#ED8DBD;border-radius:2px"></i>Parklet RIDERS</span>
+</div>
+<p class="note">Simulación ilustrativa con ubicaciones de ejemplo; no son datos de las plataformas.</p>
+</div>
+<div class="map-stage">
+<canvas id="mapCanvas" role="img" aria-label="Mapa animado de la Ciudad de Buenos Aires con el flujo de repartidores y la red RIDERS"></canvas>
+<div id="mapTip"></div>
+<div class="map-read"><span class="small">Con el mouse: radio de ~1 km</span><b id="radN">0</b>repartidores dentro del círculo</div>
+</div>
+</div>
+</section>
+
+<section id="uso" class="sec">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>07</b>Modos de uso e implementación<i></i></div>
+<h2 class="rv">Una pausa, paso a paso.</h2></div>
+<div class="uso">
+<ol id="usoList">
+<li><button aria-pressed="true" data-i="0"><b>01 · Elegí</b><span>La app muestra los nodos cercanos, su ocupación y qué ofrece cada uno.</span></button></li>
+<li><button aria-pressed="false" data-i="1"><b>02 · Llegá</b><span>Estacionás en el bicicletero: el puesto registra que está ocupado.</span></button></li>
+<li><button aria-pressed="false" data-i="2"><b>03 · Resolvé</b><span>Inflador, herramientas, baño, agua y carga, en el mismo lugar.</span></button></li>
+<li><button aria-pressed="false" data-i="3"><b>04 · Encontrate</b><span>Bancos, apoyos, gradas y mesas para esperar solo o en grupo.</span></button></li>
+<li><button aria-pressed="false" data-i="4"><b>05 · Salí</b><span>El dispositivo del manubrio avisa con vibración y luz, sin mirar el celular.</span></button></li>
+</ol>
+<div class="view" id="usoView">
+<i class="prog" id="usoProg"></i>
+<img class="on" src="img/app.jpg" alt="Capturas de la app RIDERS">
+<img src="img/bicicleteros.jpg" alt="Bicicleteros RIDERS">
+<img src="img/riders-reparando.jpg" alt="Repartidores usando la estación de reparación">
+<img src="img/bancos.jpg" alt="Bancos modulares RIDERS">
+<img src="img/parklet.jpg" alt="Parklet RIDERS sobre la calzada">
+<div class="cap" id="usoCap">La app RIDERS: tu tiempo, tu pausa, tu comunidad.</div>
+</div>
+</div>
+<p style="margin:96px 0 0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700">Implementación propuesta: la red crece eslabón por eslabón</p>
+<div class="impl">
+<div class="rv"><b>Piloto</b>Un parklet en un polo gastronómico y los primeros comercios responsables, para medir uso real.</div>
+<div class="rv d1"><b>Red de comercios</b>Locales adheridos en la app, con condiciones claras e incentivos por sumarse.</div>
+<div class="rv d2"><b>Espacios verdes</b>Nodos de descanso en plazas cercanas a los polos con más espera.</div>
+<div class="rv d3"><b>Escalar</b>Nuevos nodos donde los datos de ocupación de la app muestran demanda.</div>
+</div>
+</div>
+</section>
+
+<!-- ======================= V · LA IDENTIDAD ======================= -->
+<section class="chap az" id="c5">
+<div class="pin"><svg class="join" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+<div class="in"><span class="rom">V</span><h2>La identidad</h2><p>Una marca hecha con las mismas piezas que el mobiliario.</p><span class="brief">Kit de identidad</span></div></div>
+</section>
+
+<section id="identidad" class="sec ro" style="padding-top:clamp(64px,7vw,110px)">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>08</b>Kit de identidad<i></i></div>
+<h2 class="rv">Una marca que se lee desde la bici.</h2></div>
+<div class="id-grid">
+<div class="id-card rv" style="grid-column:span 7;background:var(--azul);color:#fff;display:flex;flex-direction:column;justify-content:space-between;min-height:340px">
+<span class="small">Logotipo</span>
+<svg viewBox="0 0 760 200" style="width:100%;height:auto" role="img" aria-label="Logotipo RIDERS"><use href="#logo"/></svg>
+<span class="small">Las esquinas del logo son las dos piezas del módulo: la marca lleva la unión adentro.</span>
+</div>
+<div class="id-card rv d1" style="grid-column:span 5;display:flex;flex-direction:column;justify-content:space-between">
+<span class="small">Tipografía</span>
+<div><div class="type-spec">Aa</div><b class="disp" style="font-size:24px">Panchang Bold</b><p class="small" style="margin:4px 0 0">Títulos, números y señalética.</p></div>
+<div style="border-top:1px solid var(--linea);padding-top:12px"><b style="font-size:20px">Roboto Mono</b><p class="small" style="margin:4px 0 0">Textos, datos y rótulos técnicos.</p></div>
+</div>
+<div class="id-card rv" style="grid-column:span 12">
+<span class="small">Paleta · el color tiene función</span>
+<div class="sw">
+<div style="background:#1428C0;color:#fff"><b>Azul #1428C0</b>Estructura. Domina en chapas y cubiertas.</div>
+<div style="background:#D7ED32"><b>Lima #D7ED32</b>Unión: nodos y módulos de unión.</div>
+<div style="background:#ED8DBD"><b>Rosa #ED8DBD</b>Ritmo y confort: respaldos.</div>
+<div style="background:#45C6AC"><b>Turquesa #45C6AC</b>Acento: reparación e hidratación.</div>
+<div style="background:#DF008C;color:#fff"><b>Fucsia #DF008C</b>Acento: bicicletero y bacha.</div>
+</div>
+</div>
+<div class="id-card rv" style="grid-column:span 5">
+<span class="small">Señalética</span>
+<button class="zoom" style="border:0;padding:0;background:none;cursor:zoom-in;width:100%;margin-top:12px"><img src="img/senaletica-cartel.jpg" alt="Cartel direccional Estación RIDERS"></button>
+<p class="small" style="margin:12px 0 0">La misma chapa calada del mobiliario, con pictogramas simples para leer en movimiento.</p>
+</div>
+<div class="id-card rv d1" style="grid-column:span 7">
+<span class="small">Afiches</span>
+<div class="posters" style="margin-top:12px">
+<img class="tilt" src="img/afiche1.jpg" alt="Afiche RIDERS lima">
+<img class="tilt" src="img/afiche.jpg" alt="Afiche RIDERS azul: Espera entre pedidos">
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ======================= VI · LA FUERZA ======================= -->
+<section class="chap li" id="c6">
+<div class="pin"><svg class="join" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+<div class="in"><span class="rom">VI</span><h2>La fuerza</h2><p>Lo que sostiene al sistema es lo que sostiene a la comunidad: la unión.</p><span class="brief">Eficacia · factibilidad · viabilidad · reflexión · material</span></div></div>
+</section>
+
+<section id="viabilidad" class="sec gr">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>09</b>Eficacia, factibilidad y viabilidad<i></i></div>
+<h2 class="rv">Por qué puede funcionar.</h2></div>
+<div class="efv">
+<div class="rv"><span class="small" style="color:var(--lima)">Eficacia</span><h3>Responde a cada espera</h3>
+<ul><li>Tres escalas para tres duraciones: comercio, parklet y espacio verde.</li><li>El espacio verde reúne baño, agua, carga, reparación y descanso para 40 personas.</li><li>La app muestra la ocupación antes de llegar y reparte la espera en la red.</li></ul></div>
+<div class="rv d1"><span class="small" style="color:var(--lima)">Factibilidad</span><h3>Se fabrica con piezas simples</h3>
+<ul><li>Un solo módulo repetible: chapa plegada y calada de 2 a 3 mm y listones de madera plástica.</li><li>Montaje en seco con bulones sobre bases de acero galvanizado.</li><li>Paneles solares para la iluminación y la carga.</li></ul></div>
+<div class="rv d2"><span class="small" style="color:var(--lima)">Viabilidad</span><h3>La necesidad ya está en agenda</h3>
+<ul><li>La Ciudad regula la espera en la vereda desde 2026 y en la Legislatura se presentó un proyecto de Estaciones de Descanso.</li><li>Modelo mixto propuesto: espacio público, comercios que suman servicios a cambio de visibilidad e incentivos, y plataformas.</li><li>Implementación por etapas, desde un piloto.</li></ul>
+<p class="src" style="color:#fff"><a href="https://www.derechoenzapatillas.com/2026/repartidores-en-la-vereda-que-dice-la-normativa/" target="_blank" rel="noopener">Normativa 2026</a> · <a href="https://www.parlamentario.com/tag/repartidores/" target="_blank" rel="noopener">Proyecto de Estaciones de Descanso</a></p></div>
+</div>
+</div>
+</section>
+
+<section id="reflexion" class="sec">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>10</b>Reflexión sobre el proceso<i></i></div>
+<h2 class="rv">Decisiones que dieron forma al proyecto.</h2></div>
+<div class="refl">
+<div class="rv"><p class="k">Cambiar la pregunta</p><p>Empezamos buscando dónde podían esperar los repartidores. La investigación mostró que la espera ya ocurre, todos los días, en los mismos puntos. El problema pasó a ser cómo acompañar esa pausa.</p></div>
+<div class="rv d1"><p class="k">Clasificar la espera</p><p>Distinguir modos de espera ordenó todo lo demás: de ahí salen las escalas, los servicios de cada una y la idea de red en lugar de un objeto aislado.</p></div>
+<div class="rv d2"><p class="k">Una sola lógica constructiva</p><p>Las correcciones mostraron que las piezas mezclaban lógicas distintas. Elegimos una: módulos de chapa y listones que se encadenan. El sistema crece y se lee como uno solo.</p></div>
+<div class="rv"><p class="k">La forma con sentido</p><p>No queríamos una figura genérica. La sacamos del cuadro de la bici: la herramienta del repartidor se vuelve el lugar donde descansa.</p></div>
+<div class="rv d1"><p class="k">Lo que quedó en el camino</p><p>Exploramos estaciones comunitarias y una red de anfitriones. De ahí quedaron los comercios responsables y la idea de que la ciudad también puede cuidar.</p></div>
+<div class="rv d2"><p class="k">Honestidad en lo digital</p><p>La app se presenta como prototipo con datos demostrativos: mostramos qué haría y cuáles son sus límites.</p></div>
+</div>
+<blockquote class="big rv">Diseñar para la espera es diseñar para la comunidad: el banco, el agua y el bicicletero son la excusa; el encuentro es el resultado.</blockquote>
+</div>
+</section>
+
+<section id="material" class="sec az">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>11</b>Manuales, piezas y material adicional<i></i></div>
+<h2>Todo el material del proyecto.</h2></div>
+<div class="dls">
+<a class="inv" href="investigacion.html"><b>Investigación</b><span>Contexto, datos, horarios, modos de espera y fuentes</span><span class="go">Abrir →</span></a>
+<a href="pdf/G31_Bitacora_Mendonca-Zeiguer.pdf" target="_blank"><b>Bitácora</b><span>El proyecto completo · PDF</span><span class="go">Abrir ↗</span></a>
+<a href="pdf/G31_Manual-de-elementos_Mendonca-Zeiguer.pdf" target="_blank"><b>Manual de elementos</b><span>Fichas por pieza · PDF</span><span class="go">Abrir ↗</span></a>
+<a href="pdf/G31_Panel_Mendonca-Zeiguer.pdf" target="_blank"><b>Panel</b><span>39 × 120 cm · PDF</span><span class="go">Abrir ↗</span></a>
+<a href="pdf/G31_Fichas-tecnicas_Mendonca-Zeiguer.pdf" target="_blank"><b>Fichas técnicas</b><span>11 elementos · A5 · PDF</span><span class="go">Abrir ↗</span></a>
+<a href="pdf/G31_Presentacion_Mendonca-Zeiguer.pdf" target="_blank"><b>Presentación</b><span>Láminas del sistema · PDF</span><span class="go">Abrir ↗</span></a>
+<a href="pdf/G31_Afiches_Mendonca-Zeiguer.pdf" target="_blank"><b>Afiches</b><span>Kit de identidad · PDF</span><span class="go">Abrir ↗</span></a>
+<a href="#video"><b>Audiovisual</b><span>Trailer del proyecto</span><span class="go">Ver ↑</span></a>
+</div>
+<p style="margin:72px 0 18px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700">Fichas técnicas · tocá para ampliar</p>
+<div class="fgrid" id="fgrid"></div>
+</div>
+</section>
+
+<footer>
+<div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;padding-top:56px;padding-bottom:40px">
+<svg viewBox="0 0 760 200" style="width:min(420px,80vw);height:auto" role="img" aria-label="RIDERS"><use href="#logo"/></svg>
+<p style="margin:0;font-size:12px;letter-spacing:.1em;text-transform:uppercase;text-align:right">G31 · Lola Mendonca y Nicole Zeiguer<br>Laboratorio de Diseño VIII · LED UTDT · 2026</p>
+</div>
+<div class="marq"><div class="tr"><span>La unión hace la fuerza</span><span>Tu tiempo</span><span>Tu pausa</span><span>Tu comunidad</span><span>La unión hace la fuerza</span><span>Tu tiempo</span><span>Tu pausa</span><span>Tu comunidad</span></div></div>
+</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Imagen ampliada"><button aria-label="Cerrar">×</button><img alt=""></div>
+<script src="js/caba.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

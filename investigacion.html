@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIDERS — Investigación · G31 Mendonca y Zeiguer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/riders.css">
+</head>
+<body>
+<div id="cur"></div><div id="curRing"></div>
+<div id="route" aria-hidden="true"><i></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="logo" viewBox="0 0 760 200">
+<polygon points="0,64 0,32 0,0 84,0 84,14 34,64" fill="currentColor"/>
+<polygon points="760,136 760,168 760,200 676,200 676,186 726,136" fill="currentColor"/>
+<text x="380" y="134" text-anchor="middle" font-family="Panchang, sans-serif" font-weight="700" font-size="104" textLength="600" lengthAdjust="spacingAndGlyphs" fill="currentColor">RIDERS</text>
+</symbol>
+</svg>
+
+<nav class="top solid" aria-label="Secciones">
+<div class="wrap">
+<a class="logo" href="index.html" aria-label="Volver al proyecto RIDERS"><svg viewBox="0 0 760 200"><use href="#logo"/></svg></a>
+<ul>
+<li><a href="#contexto">Contexto</a></li>
+<li><a href="#datos">Datos</a></li>
+<li><a href="#tiempo">Horarios</a></li>
+<li><a href="#modos">Modos de espera</a></li>
+<li><a href="#hallazgos">Hallazgos</a></li>
+<li><a href="#fuentes">Fuentes</a></li>
+<li><a href="index.html">← Proyecto</a></li>
+</ul>
+</div>
+</nav>
+
+<header class="sec az" style="padding-top:clamp(140px,14vw,220px)">
+<div class="wrap">
+<div class="sh" style="margin:0"><div class="lab"><b>R</b>Investigación · Entre pedidos<i></i></div>
+<h2 style="max-width:18ch">Qué pasa en la ciudad entre un pedido y el siguiente.</h2>
+<p>El resumen de la investigación que dio origen a RIDERS: el contexto, los números del reparto por plataformas, cuándo y cómo se espera, y lo que encontramos en el trabajo de campo.</p>
+<p><a class="btn" href="index.html">← Volver al proyecto</a></p></div>
+</div>
+</header>
+
+<section id="contexto" class="sec gr">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>R1</b>Contexto<i></i></div><h2 class="rv">De adentro del local a la vereda.</h2></div>
+<div class="cols c3">
+<div class="rv" style="background:#26262c;padding:28px"><b class="disp" style="font-size:28px;color:var(--rosa)">Antes</b><p>Durante la pandemia era común que los repartidores esperaran dentro de los locales, donde podían cargar el teléfono o pedir agua. Hoy esperan en la vereda.</p><p class="src"><a href="https://www.iproup.com/innovacion/37844-rappi-pedidosya-cuanto-cobra-un-repartidor-de-delivery" target="_blank" rel="noopener">iProUP</a></p></div>
+<div class="rv d1" style="background:#26262c;padding:28px"><b class="disp" style="font-size:28px;color:var(--rosa)">Ordenar</b><p>En 2026 una resolución porteña puso a los comercios a cargo de que la espera de los repartidores no ocupe la vereda, aunque no sean sus empleados. Comercios y repartidores la cuestionaron.</p><p class="src"><a href="https://www.derechoenzapatillas.com/2026/repartidores-en-la-vereda-que-dice-la-normativa/" target="_blank" rel="noopener">Derecho en Zapatillas</a> · <a href="https://www.iprofesional.com/negocios/469043-delivery-en-caba-repartidores-y-comercios-cuestionan-la-nueva-norma" target="_blank" rel="noopener">iProfesional</a></p></div>
+<div class="rv d2" style="background:#26262c;padding:28px"><b class="disp" style="font-size:28px;color:var(--rosa)">Proponer</b><p>En la Legislatura porteña se presentó un proyecto de ley para crear Estaciones de Descanso: lugares para esperar, cargar dispositivos y descansar.</p><p class="src"><a href="https://www.parlamentario.com/tag/repartidores/" target="_blank" rel="noopener">Parlamentario</a></p></div>
+</div>
+</div>
+</section>
+
+<section id="datos" class="sec">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>R2</b>Los números<i></i></div><h2 class="rv">Una ciudad que pide. Una flota que espera.</h2></div>
+<div class="cols c4">
+<div class="stat rv"><span class="n" data-count="1" data-pre="+" data-suf=" M">0</span><p>repartidores y conductores de apps en Argentina (estimación del sector).</p><p class="src"><a href="https://chequeado.com/el-explicador/radiografia-de-los-repartidores-y-conductores-de-apps-en-argentina-quienes-trabajan-cuanto-ganan-y-por-que-crece-el-sector/" target="_blank" rel="noopener">Chequeado</a></p></div>
+<div class="stat rv d1"><span class="n" data-count="97" data-suf=" %">0</span><p>del mercado de reparto por plataformas lo concentran Rappi y PedidosYa.</p><p class="src"><a href="https://publications.iadb.org/publications/spanish/document/nuevas-modalidades-laborales-en-la-economia-digital.pdf" target="_blank" rel="noopener">BID</a></p></div>
+<div class="stat rv d2"><span class="n" data-count="70" data-suf=" %">0</span><p>de los repartidores de PedidosYa se conecta unas 3 horas por día; el 66 % se mueve en moto.</p><p class="src"><a href="https://chequeado.com/el-explicador/radiografia-de-los-repartidores-y-conductores-de-apps-en-argentina-quienes-trabajan-cuanto-ganan-y-por-que-crece-el-sector/" target="_blank" rel="noopener">Chequeado</a></p></div>
+<div class="stat rv d3"><span class="n" data-count="22" data-pre="+" data-suf=" %">0</span><p>crecieron las órdenes de PedidosYa en Argentina en 2025.</p><p class="src"><a href="https://mercado.com.ar/tendencias/pedidosya-crecio-22-en-ordenes-en-2025-y-gano-peso-en-super-online" target="_blank" rel="noopener">Mercado</a></p></div>
+</div>
+<div class="calc rv" style="margin-top:72px">
+<p style="margin:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--lima)">¿Cuántos pedidos hacen falta para…?</p>
+<div class="opts" role="group" aria-label="Elegí un gasto" style="margin-top:18px">
+<button aria-pressed="true" data-n="453">Canasta básica familiar</button>
+<button aria-pressed="false" data-n="320">Ingreso promedio individual</button>
+<button aria-pressed="false" data-n="250">Un alquiler promedio</button>
+<button aria-pressed="false" data-n="175">Crianza de un niño</button>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px 56px;align-items:flex-end;margin-top:28px">
+<div><div class="bigN" id="calcN">453</div><div>pedidos por mes</div></div>
+<div><div class="bigN" id="calcD" style="font-size:clamp(32px,4vw,56px)">18</div><div>por día, en 25 días de trabajo</div></div>
+<p style="flex:1 1 280px;margin:0;font-size:14px">Cada cuadrado es un pedido. Entre cada uno, una espera que las cuentas no incluyen.</p>
+</div>
+<div id="dots" aria-hidden="true"></div>
+<p class="src" style="color:#fff">Índice APP, Fundación Encuentro (2026), vía <a href="https://eleconomista.com.ar/economia/cuanto-gana-repartidor-pedidosya-o-rappi-pedido-cuantos-necesita-hacer-ser-pobre-n97020" target="_blank" rel="noopener">El Economista</a>.</p>
+</div>
+</div>
+</section>
+
+<section id="tiempo" class="sec" style="padding-top:0">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>R3</b>¿Cuándo se espera?<i></i></div><h2 class="rv">Dos picos y un valle largo.</h2><p class="rv d1">La demanda se concentra al mediodía y a la noche. En el medio, la flota conectada sigue en la calle. Pasá el mouse por la curva.</p></div>
+<svg id="curve" viewBox="0 0 1200 380" role="img" aria-label="Curva cualitativa de pedidos y repartidores conectados a lo largo del día"></svg>
+<p class="note" style="margin-top:10px">Curva cualitativa, construida a partir del relevamiento y de los picos que informan las plataformas.</p>
+<div class="cols c3" style="margin-top:28px">
+<div class="stat"><b class="disp" style="font-size:22px">Viernes 21 h</b><p>Pico anual de pedidos de hamburguesas.</p><p class="src"><a href="https://mercado.com.ar/tendencias/pedidosya-el-consumo-de-hamburguesas-subio-18-en-argentina-y-supero-30-millones" target="_blank" rel="noopener">Mercado / PedidosYa</a></p></div>
+<div class="stat"><b class="disp" style="font-size:22px">Sábado 21 h</b><p>Pico de pizza y empanadas.</p><p class="src"><a href="https://mercado.com.ar/tendencias/pedidosya-registro-un-alza-de-20-en-pedidos-de-empanadas-durante-2025" target="_blank" rel="noopener">Mercado / PedidosYa</a></p></div>
+<div class="stat"><b class="disp" style="font-size:22px">Domingo 22 h</b><p>El horario con más pedidos de helado.</p><p class="src"><a href="https://mercado.com.ar/vida-y-estilo/pedidosya-pedidos-de-helado-crecieron-19-y-el-pico-llega-los-domingos-a-las-22" target="_blank" rel="noopener">Mercado / PedidosYa</a></p></div>
+</div>
+</div>
+</section>
+
+<section id="modos" class="sec ro">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>R4</b>Trabajo de campo<i></i></div><h2 class="rv">No hay una sola espera.</h2><p class="rv d1">Relevando los lugares donde se para, identificamos cuatro modos de espera. Pasá por cada tarjeta.</p></div>
+<div class="modes">
+<div class="mode" tabindex="0"><span class="n">01</span><div><b class="disp" style="font-size:20px">De pedido</b><p class="d">En la puerta del local hasta que sale la comida. Corta, de pie, con la mochila puesta.</p></div></div>
+<div class="mode" tabindex="0"><span class="n">02</span><div><b class="disp" style="font-size:20px">Activa</b><p class="d">Conectado y atento a la próxima asignación: hace falta apoyo, sombra y carga.</p></div></div>
+<div class="mode" tabindex="0"><span class="n">03</span><div><b class="disp" style="font-size:20px">Social</b><p class="d">Varios repartidores en el mismo punto: se comparte información y se ayuda con la bici.</p></div></div>
+<div class="mode" tabindex="0"><span class="n">04</span><div><b class="disp" style="font-size:20px">Pasiva</b><p class="d">El valle entre picos, a veces de más de una hora: sentarse, baño, agua, descanso.</p></div></div>
+</div>
+<h3 class="disp rv" style="font-size:clamp(22px,2.2vw,34px);margin:88px 0 24px">Tres formas de moverse por la ciudad</h3>
+<div class="cols c3">
+<div class="type rv"><svg viewBox="0 0 300 120" aria-hidden="true"><g id="tFijo"></g></svg><b class="disp">Fijo</b><p class="small" style="margin:6px 0 0">Vuelve siempre al mismo punto de espera.</p></div>
+<div class="type rv d1"><svg viewBox="0 0 300 120" aria-hidden="true"><g id="tZonal"></g></svg><b class="disp">Zonal</b><p class="small" style="margin:6px 0 0">Se mueve dentro de una zona conocida.</p></div>
+<div class="type rv d2"><svg viewBox="0 0 300 120" aria-hidden="true"><g id="tMovil"></g></svg><b class="disp">Móvil</b><p class="small" style="margin:6px 0 0">Sigue a los pedidos y espera donde lo deja el último.</p></div>
+</div>
+</div>
+</section>
+
+<section id="hallazgos" class="sec">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>R5</b>Hallazgos<i></i></div><h2 class="rv">La comunidad se arma sola.</h2></div>
+<div class="cols c2" style="align-items:center">
+<div>
+<p class="rv">Sin que nadie lo organice, los repartidores se reconocen en las esquinas donde esperan. Y esa comunidad sigue en el celular: grupos para avisar dónde hay baño, qué local hace esperar, quién necesita una mano con la bici.</p>
+<p class="rv d1"><b>Conclusión:</b> el problema no es solo la falta de infraestructura. Lo que ya funciona, el apoyo entre pares, no tiene dónde suceder.</p>
+<p class="rv d2" style="font-family:var(--disp);font-size:clamp(20px,2vw,32px);line-height:1.2;margin-top:40px"><s style="text-decoration-color:var(--fucsia);opacity:.55">¿Dónde pueden esperar?</s><br><span style="color:var(--azul)">¿Cómo acompañamos una espera que ya sucede?</span></p>
+</div>
+<div class="chat" id="chat" aria-label="Recreación de una conversación en un grupo de repartidores">
+<div class="bubble">¿Alguien sabe un baño cerca de Plaza Serrano?</div>
+<div class="bubble me">En el café de la esquina te dejan si avisás</div>
+<div class="bubble">Se me pinchó la rueda en Scalabrini</div>
+<div class="bubble me">Estoy a 2 cuadras, tengo parches. Voy</div>
+<div class="bubble">Gracias, hermano</div>
+<p class="note" style="align-self:flex-start">Recreación ilustrativa</p>
+</div>
+</div>
+<p style="margin-top:72px"><a class="btn" href="index.html#sintesis">Ver cómo responde RIDERS →</a></p>
+</div>
+</section>
+
+<section id="fuentes" class="sec gr">
+<div class="wrap">
+<div class="sh"><div class="lab"><b>R6</b>Fuentes<i></i></div></div>
+<ol class="sources">
+<li>Chequeado (2026). <a href="https://chequeado.com/el-explicador/radiografia-de-los-repartidores-y-conductores-de-apps-en-argentina-quienes-trabajan-cuanto-ganan-y-por-que-crece-el-sector/" target="_blank" rel="noopener">Radiografía de los repartidores y conductores de apps en Argentina</a>.</li>
+<li>BID. <a href="https://publications.iadb.org/publications/spanish/document/nuevas-modalidades-laborales-en-la-economia-digital.pdf" target="_blank" rel="noopener">Nuevas modalidades laborales en la economía digital: un estudio empírico del trabajo de reparto en Argentina</a>.</li>
+<li>Fundación Encuentro, Índice APP, vía <a href="https://eleconomista.com.ar/economia/cuanto-gana-repartidor-pedidosya-o-rappi-pedido-cuantos-necesita-hacer-ser-pobre-n97020" target="_blank" rel="noopener">El Economista</a> (2026).</li>
+<li>Forbes Argentina. <a href="https://www.forbesargentina.com/negocios/la-sociedad-cansancio-impulsa-negocio-delivery-n90236" target="_blank" rel="noopener">La "sociedad del cansancio" impulsa el negocio del delivery</a>.</li>
+<li>Mercado. <a href="https://mercado.com.ar/tendencias/pedidosya-crecio-22-en-ordenes-en-2025-y-gano-peso-en-super-online" target="_blank" rel="noopener">PedidosYa creció 22 % en órdenes en 2025</a> e informes de consumo por categoría.</li>
+<li>iProfesional. <a href="https://www.iprofesional.com/negocios/469043-delivery-en-caba-repartidores-y-comercios-cuestionan-la-nueva-norma" target="_blank" rel="noopener">Pizzerías y repartidores cuestionan la norma porteña que regula la espera del delivery</a>.</li>
+<li>Derecho en Zapatillas (2026). <a href="https://www.derechoenzapatillas.com/2026/repartidores-en-la-vereda-que-dice-la-normativa/" target="_blank" rel="noopener">Repartidores en la vereda: qué dice la normativa</a>.</li>
+<li>iProUP. <a href="https://www.iproup.com/innovacion/37844-rappi-pedidosya-cuanto-cobra-un-repartidor-de-delivery" target="_blank" rel="noopener">Rappi y PedidosYa: cuánto cobra un repartidor</a>.</li>
+<li>Parlamentario. <a href="https://www.parlamentario.com/tag/repartidores/" target="_blank" rel="noopener">Piden crear estaciones de descanso para repartidores</a>.</li>
+<li>Haidar, J. (2020). La configuración del proceso de trabajo en las plataformas de reparto en la Ciudad de Buenos Aires. IIGG-UBA.</li>
+<li>Límites de barrios del mapa: Buenos Aires Data, GCBA.</li>
+</ol>
+</div>
+</section>
+
+<footer>
+<div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;padding-top:56px;padding-bottom:40px">
+<a href="index.html" aria-label="Volver al proyecto" style="color:#fff"><svg viewBox="0 0 760 200" style="width:min(360px,80vw);height:auto"><use href="#logo"/></svg></a>
+<p style="margin:0;font-size:12px;letter-spacing:.1em;text-transform:uppercase;text-align:right">G31 · Lola Mendonca y Nicole Zeiguer<br>Laboratorio de Diseño VIII · LED UTDT · 2026</p>
+</div>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

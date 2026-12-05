@@ -1,0 +1,6 @@
+Faltan dos PDF que la página ya enlaza. Agregalos con estos nombres:
+
+    G31_Bitacora_Mendonca-Zeiguer.pdf
+    G31_Manual-de-elementos_Mendonca-Zeiguer.pdf
+
+GitHub no acepta archivos de más de 100 MB: exportá los PDF optimizados para pantalla.
